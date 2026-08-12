@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "response": "Example response 1 — replace this file with your real 200 model responses."
+  },
+  {
+    "id": 2,
+    "response": "Example response 2 — each object needs an id (integer) and a response (string)."
+  },
+  {
+    "id": 3,
+    "response": "Example response 3 — the site will randomly pick 50 of these for each grader."
+  },
+  {
+    "id": 4,
+    "response": "Example response 4 — keep the file as a flat JSON array."
+  },
+  {
+    "id": 5,
+    "response": "Example response 5 — push your updated responses.json and the site picks it up immediately."
+  }
+]
